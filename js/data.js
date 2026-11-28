@@ -91,7 +91,7 @@ window.PI = {
   },
 
   events: [
-    { date: "2026-05-23", name: "Bass in the Parking", venue: "Montmeló, Spain" },
+    { date: "2026-05-23", name: "Bass in the Parking", venue: "Montmeló, Barcelona, Spain" },
     { date: "2026-07-18", name: "Pólvora Hardcore", venue: "Terminal Zero, Barcelona, Spain" },
     { date: "2026-08-15", name: "Pólvora Hardcore", venue: "Born2B, Barcelona, Spain" },
     { date: "2026-10-03", name: "Hardstyle Takeover", venue: "D9 Aribau, Barcelona, Spain" },
