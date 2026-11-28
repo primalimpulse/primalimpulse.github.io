@@ -109,5 +109,12 @@ window.PI = {
       map: "https://maps.app.goo.gl/1uh84EqtmUTWtEyz9",
       tickets: "https://site.fourvenues.com/es/la-primera-2/events/la-primera-09-01-2027-CLE4",
     },
+    {
+      date: "2027-01-30",
+      name: "A Nightmare in MadHouse",
+      venue: "Ultraclub Millennium, Girona, Spain",
+      map: "https://maps.app.goo.gl/xNRNxMbnnuceCWsV8",
+      tickets: "https://shop.weeztix.com/572403d5-13e9-4d00-8bdc-0ae1d8094154/tickets",
+    },
   ],
 };
