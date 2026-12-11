@@ -65,6 +65,7 @@
 
     var tag = "Original";
     if (track.type === "remix") tag = track.of ? "Remix of " + track.of : "Remix";
+    if (track.type === "edit") tag = "Edit";
     body.appendChild(el("p", "track__tag", tag));
 
     var links = el("div", "track__links");

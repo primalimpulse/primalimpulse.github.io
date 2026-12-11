@@ -3,7 +3,7 @@
 
    Tracks
      title       shown on the card
-     type        "original" or "remix"
+     type        "original", "remix" or "edit"
      of          remixes only: "Artist - Song". Leave "" to show a plain "Remix" tag
      cover       square WebP, about 600px, in assets/covers/
      spotify     link, or "" to hide the button
@@ -75,11 +75,10 @@ window.PI = {
     },
     {
       title: "Colors",
-      type: "remix",
-      of: "",
+      type: "edit",
       cover: "assets/covers/colors.webp",
       spotify: "",
-      soundcloud: "https://soundcloud.com/primalimpulsedj/colors",
+      soundcloud: "",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-Colors-Extended-Kick-Edit.flac",
     },
   ],
