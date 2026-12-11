@@ -320,11 +320,20 @@ img { display: block; max-width: 100%; }
 
 /* ---------- Music ---------- */
 
+.tracks__group { margin-top: clamp(1.75rem, 4vw, 2.75rem); }
+.tracks__group:not([hidden]) ~ .tracks__group { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+
+.tracks__group-title {
+  margin: 0;
+  font: 400 1.3rem/1.1 var(--font-display);
+  text-transform: uppercase;
+}
+
 .tracks {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
   gap: 2.25rem 1.5rem;
-  margin: clamp(1.75rem, 4vw, 2.75rem) 0 0;
+  margin: 1.25rem 0 0;
   padding: 0;
   list-style: none;
 }

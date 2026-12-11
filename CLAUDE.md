@@ -43,6 +43,7 @@ window.PI = {
 ```
 
 - Track card: square cover, title, Original, Edit or "Remix of X" tag, a square icon button for each listen link that exists, Download button hidden while `download` is empty.
+- Music is split by `type` into Originals, Remixes and Edits groups (in `data.js` order); a group with no tracks is hidden.
 - Covers: WebP, about 600px square, lazy-loaded, in `assets/covers/`.
 - Set: one featured YouTube video. Poster is a self-hosted 16:9 WebP in `assets/sets/`; the youtube-nocookie iframe is only created when play is pressed.
 - Events: ISO dates. "Today" is computed in Europe/Madrid. An event stays upcoming through its whole day, then moves to "Past shows" automatically. Upcoming sorted ascending, past descending. Empty upcoming list shows a prompt to book us. An upcoming event with a `tickets` URL shows a Tickets button (`.btn--small.btn--primary`, opens in a new tab); it is never shown on past shows or without a supplied link.

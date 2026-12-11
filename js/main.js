@@ -84,11 +84,20 @@
     return li;
   }
 
+  /* One group per track type, in data.js order. A group with no tracks stays hidden. */
   function renderTracks() {
-    var list = document.getElementById("track-list");
-    if (!list || !Array.isArray(data.tracks)) return;
-    data.tracks.forEach(function (track) {
-      list.appendChild(trackCard(track));
+    if (!Array.isArray(data.tracks)) return;
+    ["original", "remix", "edit"].forEach(function (type) {
+      var list = document.getElementById("tracks-" + type);
+      var wrap = document.getElementById("tracks-" + type + "-wrap");
+      if (!list || !wrap) return;
+      var tracks = data.tracks.filter(function (track) {
+        return (track.type || "original") === type;
+      });
+      tracks.forEach(function (track) {
+        list.appendChild(trackCard(track));
+      });
+      wrap.hidden = tracks.length === 0;
     });
   }
 

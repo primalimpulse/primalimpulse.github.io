@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/mascot.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/bowlby-one.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=25">
 </head>
 <body>
 
@@ -88,7 +88,18 @@
     <section class="section" id="music" aria-labelledby="music-title">
       <h2 class="section__title" id="music-title">Music</h2>
       <p class="section__intro">Remixes of songs that never asked for it.</p>
-      <ul class="tracks" id="track-list"></ul>
+      <div class="tracks__group" id="tracks-original-wrap" hidden>
+        <h3 class="tracks__group-title">Originals</h3>
+        <ul class="tracks" id="tracks-original"></ul>
+      </div>
+      <div class="tracks__group" id="tracks-remix-wrap" hidden>
+        <h3 class="tracks__group-title">Remixes</h3>
+        <ul class="tracks" id="tracks-remix"></ul>
+      </div>
+      <div class="tracks__group" id="tracks-edit-wrap" hidden>
+        <h3 class="tracks__group-title">Edits</h3>
+        <ul class="tracks" id="tracks-edit"></ul>
+      </div>
       <noscript>
         <p class="section__intro">
           The track list needs JavaScript. Everything is also on
@@ -171,8 +182,8 @@
     <p>© 2026 Primal Impulse. No fruit was harmed in the making of this website.</p>
   </footer>
 
-  <script src="js/data.js?v=24"></script>
-  <script src="js/main.js?v=24"></script>
+  <script src="js/data.js?v=25"></script>
+  <script src="js/main.js?v=25"></script>
   <script data-goatcounter="https://primal-impulse.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 
 </body>
