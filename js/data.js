@@ -81,6 +81,14 @@ window.PI = {
       soundcloud: "",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-Colors-Extended-Kick-Edit.flac",
     },
+    {
+      title: "The End of Tusa",
+      type: "edit",
+      cover: "assets/covers/the-end-of-tusa.webp",
+      spotify: "",
+      soundcloud: "",
+      download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-The-End-of-Tusa-Extended-Mix.flac",
+    },
   ],
 
   set: {
