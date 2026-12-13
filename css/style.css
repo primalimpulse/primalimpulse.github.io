@@ -70,6 +70,9 @@ body::before {
 
 img { display: block; max-width: 100%; }
 
+/* The icon sprite in index.html: a class, not a style attribute, so the CSP can stay strict */
+.sprite { position: absolute; }
+
 :focus-visible {
   outline: 3px solid var(--yellow);
   outline-offset: 3px;

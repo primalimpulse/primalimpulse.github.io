@@ -12,6 +12,27 @@
     return node;
   }
 
+  /* Links from data.js must be https (or this site); anything else, such as a
+     javascript: URL pasted by mistake, is dropped instead of rendered. */
+  function safeLink(value) {
+    if (!value) return "";
+    try {
+      var url = new URL(value, location.href);
+      if (url.protocol === "https:" || url.origin === location.origin) return url.href;
+    } catch (e) { /* not a URL */ }
+    return "";
+  }
+
+  /* Images must come from this site, which is also what the CSP allows */
+  function safeImage(value) {
+    if (!value) return "";
+    try {
+      var url = new URL(value, location.href);
+      if (url.origin === location.origin) return url.href;
+    } catch (e) { /* not a URL */ }
+    return "";
+  }
+
   function linkButton(label, href, accessibleName, extraClass) {
     var a = el("a", "btn btn--small" + (extraClass ? " " + extraClass : ""), label);
     a.href = href;
@@ -52,7 +73,7 @@
     var li = el("li", "track");
 
     var cover = el("img", "track__cover");
-    cover.src = track.cover;
+    cover.src = safeImage(track.cover);
     cover.alt = "Cover art for " + track.title;
     cover.width = 600;
     cover.height = 600;
@@ -69,14 +90,17 @@
     body.appendChild(el("p", "track__tag", tag));
 
     var links = el("div", "track__links");
-    if (track.spotify) {
-      links.appendChild(iconButton("spotify", track.spotify, "Listen to " + track.title + " on Spotify", "Spotify"));
+    var spotify = safeLink(track.spotify);
+    var soundcloud = safeLink(track.soundcloud);
+    var download = safeLink(track.download);
+    if (spotify) {
+      links.appendChild(iconButton("spotify", spotify, "Listen to " + track.title + " on Spotify", "Spotify"));
     }
-    if (track.soundcloud) {
-      links.appendChild(iconButton("soundcloud", track.soundcloud, "Listen to " + track.title + " on SoundCloud", "SoundCloud"));
+    if (soundcloud) {
+      links.appendChild(iconButton("soundcloud", soundcloud, "Listen to " + track.title + " on SoundCloud", "SoundCloud"));
     }
-    if (track.download) {
-      links.appendChild(linkButton("Download", track.download, "Download " + track.title + " for free", "btn--primary"));
+    if (download) {
+      links.appendChild(linkButton("Download", download, "Download " + track.title + " for free", "btn--primary"));
     }
     body.appendChild(links);
 
@@ -107,14 +131,15 @@
   function renderSet() {
     var mount = document.getElementById("set-player");
     var set = data.set;
-    if (!mount || !set || !set.youtube) return;
+    /* A YouTube video ID is 11 characters of letters, digits, - and _ */
+    if (!mount || !set || !/^[A-Za-z0-9_-]{11}$/.test(set.youtube || "")) return;
 
     var poster = el("a", "set__poster");
     poster.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(set.youtube);
     poster.setAttribute("aria-label", "Play the set: " + set.title + ". Loads the video from YouTube.");
 
     var img = el("img");
-    img.src = set.poster;
+    img.src = safeImage(set.poster);
     img.alt = "";
     img.width = 1280;
     img.height = 720;
@@ -187,9 +212,10 @@
     /* A secret show can still disclose its venue; without one it gets the stock note */
     if (event.venue) {
       var venue = el("p", "event__note");
-      if (event.map) {
+      var mapLink = safeLink(event.map);
+      if (mapLink) {
         var map = el("a", null, event.venue);
-        map.href = event.map;
+        map.href = mapLink;
         map.target = "_blank";
         map.rel = "noopener";
         map.setAttribute("aria-label", event.venue + ", open in maps");
@@ -204,8 +230,9 @@
     li.appendChild(info);
 
     /* Tickets: upcoming shows only, and only when the band has supplied a link */
-    if (isUpcoming && event.tickets) {
-      var tickets = linkButton("Tickets", event.tickets,
+    var ticketLink = safeLink(event.tickets);
+    if (isUpcoming && ticketLink) {
+      var tickets = linkButton("Tickets", ticketLink,
         "Tickets for " + (event.name || "the secret show") + " on " + time.textContent,
         "btn--primary event__tickets");
       tickets.target = "_blank";
