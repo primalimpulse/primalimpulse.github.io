@@ -112,7 +112,7 @@ window.PI = {
     {
       date: "2027-01-09",
       name: "La Primera Batalla",
-      venue: "Sala Vols, Tarragona",
+      venue: "Sala Vols, Tarragona, Spain",
       map: "https://maps.app.goo.gl/1uh84EqtmUTWtEyz9",
       tickets: "https://site.fourvenues.com/es/la-primera-2/events/la-primera-09-01-2027-CLE4",
     },
