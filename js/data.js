@@ -110,13 +110,6 @@ window.PI = {
       tickets: "https://site.fourvenues.com/en/primal-impulse/events/hardstyle-takeover-05-01-2027-X121",
     },
     {
-      date: "2027-01-09",
-      name: "La Primera Batalla",
-      venue: "Sala Vols, Tarragona, Spain",
-      map: "https://maps.app.goo.gl/1uh84EqtmUTWtEyz9",
-      tickets: "https://site.fourvenues.com/es/la-primera-2/events/la-primera-09-01-2027-CLE4",
-    },
-    {
       date: "2027-01-30",
       name: "A Nightmare in MadHouse",
       venue: "Ultraclub Millennium, Girona, Spain",
