@@ -60,4 +60,4 @@ window.PI = {
 
 ## Still missing (ask, do not guess)
 - Original "Artist - Song" for each remix (cards show a plain "Remix" tag until then)
-- Download file for APTerror; press kit content (longer bios, tech rider); domain name
+- Press kit content (longer bios, tech rider); domain name

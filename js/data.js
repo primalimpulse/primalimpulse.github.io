@@ -35,7 +35,7 @@ window.PI = {
       cover: "assets/covers/apterror.webp",
       spotify: "https://open.spotify.com/track/4Eqv4ZfHrcklZlUhXrbWx9",
       soundcloud: "https://soundcloud.com/primalimpulsedj/apterror",
-      download: "",
+      download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-APTerror-Extended-Mix.flac",
     },
     {
       title: "Imperial March",
