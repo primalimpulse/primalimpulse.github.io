@@ -43,7 +43,7 @@ window.PI = {
       of: "",
       cover: "assets/covers/imperial-march.webp",
       spotify: "https://open.spotify.com/track/13xb5fk5J5y9AnwUgEbiAH",
-      soundcloud: "https://soundcloud.com/primalimpulsedj/imperial_march",
+      soundcloud: "https://soundcloud.com/primalimpulsedj/imperial-march",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-Imperial-March-Extended-Mix.flac",
     },
     {
@@ -52,7 +52,7 @@ window.PI = {
       of: "",
       cover: "assets/covers/bad-guy.webp",
       spotify: "https://open.spotify.com/track/7xqiJafoGskmfTovEdlBEy",
-      soundcloud: "https://soundcloud.com/primalimpulsedj/bad_guy",
+      soundcloud: "https://soundcloud.com/primalimpulsedj/bad-guy",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-Bad-Guy-Extended-Mix.flac",
     },
     {
@@ -61,7 +61,7 @@ window.PI = {
       of: "",
       cover: "assets/covers/zaag-this-party.webp",
       spotify: "",
-      soundcloud: "https://soundcloud.com/primalimpulsedj/zaagthisparty",
+      soundcloud: "https://soundcloud.com/primalimpulsedj/zaag-this-party",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-Zaag-This-Party-Extended-Mix.flac",
     },
     {
@@ -70,7 +70,7 @@ window.PI = {
       of: "",
       cover: "assets/covers/toto-de-loca.webp",
       spotify: "",
-      soundcloud: "https://soundcloud.com/primalimpulsedj/toto_de_loca",
+      soundcloud: "https://soundcloud.com/primalimpulsedj/toto-de-loca",
       download: "https://github.com/primalimpulse/primal-impulse-downloads/releases/download/tracks/Primal-Impulse-TOTO-DE-LOCA-Uptempo-Remix-Extended-Mix.flac",
     },
     {
